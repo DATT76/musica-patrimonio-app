@@ -1,0 +1,3 @@
+# El service worker debe pedirse siempre a la red, para que el iPad reciba la versión nueva.
+/sw.js
+  Cache-Control: no-cache
