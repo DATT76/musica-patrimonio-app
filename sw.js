@@ -1,5 +1,5 @@
 /* Service worker: la aplicación funciona sin conexión. Sube VERSION al publicar cambios. */
-const VERSION = 'mp-v1.1.2';
+const VERSION = 'mp-v1.1.3';
 const SHELL = ['./', './styles.css', './app.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png', './brand/logo-violon.png'];
@@ -11,7 +11,7 @@ function cabecerasLimpias(headers) {
 }
 
 /* Safari rechaza navegaciones si la respuesta del SW tiene redirected=true
-   (p. ej. tras el 308 de Cloudflare Pages de /index.html a /). */
+   (p. ej. si el servidor redirige /index.html a /). */
 function sinRedireccion(res) {
   if (!res || !res.redirected) return res;
   return new Response(res.body, {
