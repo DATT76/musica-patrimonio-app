@@ -1,4 +1,5 @@
 'use strict';
+const APP_VERSION = '1.1.3';
 /* Música y Patrimonio · Gestión — aplicación autocontenida (sin servidor).
    Los datos se guardan en localStorage del dispositivo. */
 
@@ -918,7 +919,8 @@ views.ajustes = () => {
   <section class="card mt"><h2>Instalar en el dispositivo</h2>
     ${promptInstalar ? '<button class="btn mb" data-act="instalar">Instalar aplicación</button>' : ''}
     <p class="small"><b>iPhone / iPad:</b> abre esta página en <b>Safari</b> → botón Compartir → «Añadir a pantalla de inicio». <b>Ordenador (Chrome/Edge):</b> icono de instalar en la barra de direcciones.</p>
-    <p class="small muted">Importante: en iPhone/iPad la app instalada tiene su <u>propio almacenamiento</u>, separado del de Safari. Instálala primero y usa los datos desde la app instalada, o pasa los datos con Exportar/Importar copia. Los datos no se sincronizan entre dispositivos: usa la copia JSON para llevarlos de uno a otro.</p></section>`;
+    <p class="small muted">Importante: en iPhone/iPad la app instalada tiene su <u>propio almacenamiento</u>, separado del de Safari. Instálala primero y usa los datos desde la app instalada, o pasa los datos con Exportar/Importar copia. Los datos no se sincronizan entre dispositivos: usa la copia JSON para llevarlos de uno a otro.</p></section>
+  <p class="small muted" style="text-align:center;margin-top:1.2rem">Música y Patrimonio · Gestión ${APP_VERSION}</p>`;
   $('#set').addEventListener('submit', e => {
     e.preventDefault(); const f = e.target.elements;
     S.nombre = f.nombre.value.trim() || 'Música y Patrimonio'; S.cif = f.cif.value.trim(); S.direccion = f.direccion.value.trim(); S.telefono = f.telefono.value.trim(); S.web = f.web.value.trim();

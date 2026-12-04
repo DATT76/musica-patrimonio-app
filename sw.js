@@ -1,5 +1,5 @@
 /* Service worker: la aplicación funciona sin conexión. Sube VERSION al publicar cambios. */
-const VERSION = 'mp-v1.1.3';
+const VERSION = 'mp-v1.1.4';
 const SHELL = ['./', './styles.css', './app.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
   './icons/apple-touch-icon.png', './brand/logo-violon.png'];
